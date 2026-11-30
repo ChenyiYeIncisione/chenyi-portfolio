@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { crafts } from "./data";
 import WorksCarousel from "./works-carousel";
+import ExhibitionsCarousel from "./exhibitions-carousel";
 
 export default function Home() {
   return (
@@ -71,8 +72,10 @@ export default function Home() {
         </div>
       </section>
 
+      <ExhibitionsCarousel />
+
       <section className="about-strip">
-        <span className="index">03 / ABOUT THE ARTIST</span>
+        <span className="index">04 / ABOUT THE ARTIST</span>
         <div className="about-artist-content">
           <div className="about-artist-text">
             <h2>About Artist</h2>
